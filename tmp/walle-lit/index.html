@@ -1,0 +1,346 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<meta name=robots content="noindex,nofollow"><title>WALL-E helium cell: literature review</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:1000px;margin:16px auto;padding:0 16px;color:#222;background:#fff;line-height:1.45}
+h2{margin-top:2em;border-bottom:1px solid #ccc;padding-bottom:4px}h3{margin-top:1.6em}
+table{border-collapse:collapse;font-size:14px;margin:10px 0;display:block;overflow-x:auto}
+td,th{border:1px solid #ccc;padding:3px 8px;text-align:left;vertical-align:top}th{background:#f3f3f3}
+figure{margin:18px 0;padding:10px;border:1px solid #ddd;background:#fafafa}
+figure img{max-width:100%;height:auto;display:block;margin:0 auto;background:#fff}
+figure.small img{max-width:560px;width:100%}
+figcaption{font-size:14px;margin-top:8px;color:#333}
+.est{color:#8a4b00;font-weight:600}.unv{color:#a00;font-weight:600}
+.box{border-left:4px solid #1f77b4;background:#f2f7fc;padding:8px 14px;margin:14px 0}
+nav a{margin-right:14px}
+</style></head><body>
+<h1>WALL-E helium cell for BaF⁺: literature review</h1>
+<p>2026-12-02 (updated after reading the journal versions of Egorov 2002, Patterson &amp; Doyle 2015 and Tanuma 2000). Unlinked working page. Literature only; none of our simulation results are on this page.
+Figures are reproduced from the cited papers for private reference.</p>
+<p><span class=est>[est]</span> = our own arithmetic from literature inputs, not a published number.
+<span class=unv>[unverified]</span> = seen only in a search snippet or a secondary source. Section 8 lists what could not be checked.</p>
+<p>Cell considered: bore Ø24.13 × 38.1 mm (43 mm with the back spacer), one Ø3.33 mm hole in a 1.59 mm front plate,
+helium from a ring slot at the back, 4 K, gas space 27.3 cm³.</p>
+<nav><a href="#s1">1 One hole or two</a><a href="#s2">2 Injected beams</a><a href="#s3">3 Buffer-gas beam cells</a>
+<a href="#s4">4 Design rules</a><a href="#s5">5 Operating point</a><a href="#s6">6 Molecule survival</a>
+<a href="#s7">7 Charge, adducts, space charge</a><a href="#s8">8 Gaps</a><a href="#s9">9 Suggestions</a></nav>
+
+<h2 id=s1>1. One hole or two?</h2>
+<div class=box><b>The literature supports a separate entrance and exit.</b> Every device found that turns an injected
+beam into an outgoing beam uses two holes, with the exit opposite the entrance in the cases read. Entry and exit by the
+same hole, with extraction by the gas flow, was not found anywhere, for ions or neutrals.</div>
+<ul>
+<li><b>Same hole, neutral beams, sample kept in the cell</b> (Egorov 2002, Campbell 2007, Hummon 2008). It works: about one third
+of the Rb aimed at the hole was loaded at 1.2×10¹⁶ cm⁻³. But each of these papers names the helium streaming
+out of the entrance and scattering the incoming beam as the main problem, solved with 4 K charcoal pumping at the hole.
+One set-up failed for this reason.</li>
+<li><b>When the same group wanted a beam out, they added a second aperture</b> on the opposite side (Patterson &amp; Doyle 2015).
+Capillary-fed sources are likewise in at one end, out at the other.</li>
+<li><b>Every low-energy ion device read</b> has separate holes: RFQ coolers (coaxial, opposite ends), injected-ion drift
+tubes (0.5 mm in, 0.5–0.7 mm out, including one in 4 K helium at WALL-E's density), flow tubes (about 1 mm injection hole upstream, sampling hole about 1 m downstream, and a Venturi
+inlet built specifically to stop helium streaming back out of the ion entrance).</li>
+<li><b>Why helium makes it more pressing.</b> BaF⁺ stays an ion in helium (section 7), so with one hole the field that
+slows the incoming ions pulls the cold ions straight back up the beamline. The jet outside a 3.33 mm hole at
+5×10¹⁶ cm⁻³ holds about 1.4×10¹⁶ cm⁻² of helium <span class=est>[est]</span>, about a fifth of the column that stops a
+250 eV BaF⁺, and it sits in the deceleration optics.</li>
+<li><b>Operating points in the literature.</b> At 1–6×10¹⁶ cm⁻³ the ion devices without rf confinement use entrance holes of 1 mm or
+less and inject at 10–20 eV or below. The 4 K drift tube of Tanuma et al. (0.5 mm holes, under 10 eV, 1.7×10¹⁶–1.7×10¹⁷ cm⁻³)
+is the nearest existing device to a two-hole WALL-E. The neutral two-hole source of Patterson &amp; Doyle runs far thinner
+(4×10¹⁴ cm⁻³) because its molecules arrive at thermal energy. A 3.3 mm shared hole and 500–1000 eV are outside every operating point found.</li>
+</ul>
+
+<h2 id=s2>2. Injected beams: the geometry evidence</h2>
+<table>
+<tr><th>Device</th><th>In / out</th><th>Holes</th><th>Helium</th><th>Beam</th><th>Result and stated limit</th></tr>
+<tr><td>Egorov 2002 (thesis ch. 3; PRA 66, 043401)</td><td><b>same hole</b>, no extraction</td><td>0–3 mm</td><td>optimum 1.2×10¹⁶ cm⁻³, 4 K; 150 cm³ cell</td><td>thermal Rb, 3×10¹³ /s</td><td>about 1/3 loaded, 10¹² atoms. Too dense: atoms stop at the front cover, and the outflow scatters the beam. Helium density outside the hole about 1/20 of the cell's (fit, with charcoal pumping)</td></tr>
+<tr><td>Campbell 2007, arXiv:physics/0702071</td><td><b>same hole</b>, trap</td><td>Ø3 mm, source 12 cm away</td><td>—</td><td>NH</td><td>&gt; 10⁸ trapped. Outflow scattering "a significant technical problem"; fixed with a 4 K charcoal tube</td></tr>
+<tr><td>Hummon 2008, arXiv:0802.1662</td><td>same hole, trap</td><td>Ø10 mm</td><td>3–10×10¹⁴ cm⁻³ ³He</td><td>N, NH</td><td>10¹¹ N trapped; larger hole goes with 30× lower density</td></tr>
+<tr><td><b>Patterson &amp; Doyle 2015</b>, arXiv:1407.4823</td><td><b>separate, opposite</b></td><td>Ø10 mm in; exit size not given</td><td><b>4 ± 2 × 10¹⁴ cm⁻³</b>, 4.7 K</td><td>warm benzonitrile (thermal energy)</td><td>67 ± 5 m/s beam, about 10¹⁵ /s; 10¹² cm⁻³ molecules in the cell. Density must let molecules "penetrate the gas curtain" yet stop them before the far wall</td></tr>
+<tr><td>Patterson 2009, arXiv:0812.2212</td><td>separate, opposite ends</td><td>6 mm in, 3 mm out; Ø10 × 80 mm tube</td><td>Ne 110 SCCM, 6–15 K</td><td>hot K + Ne</td><td>10¹⁶ atoms/s</td></tr>
+<tr><td>van Buuren 2009, arXiv:0806.2523</td><td>capillary in, hole out</td><td>1 mm out</td><td>about 10¹⁴ cm⁻³, 5 K</td><td>warm ND₃</td><td>best cell length 2 cm; most molecules stick to the walls</td></tr>
+<tr><td>Flow tube (SIFT)</td><td>separate, about 1 m apart</td><td>about 1 mm in</td><td>0.5 Torr = 1.6×10¹⁶ cm⁻³, 145 sccm</td><td>10–20 eV ions</td><td>Venturi inlet aims the helium away from the ion entrance</td></tr>
+<tr><td>Drift tube, Kaneko 1978</td><td>separate, opposite</td><td>0.5 mm in, 0.7 mm out, 84 mm long</td><td>1 Torr = 3.2×10¹⁶ cm⁻³</td><td>10 eV ions</td><td>"decelerated down to 10 eV before injection" to shorten stopping</td></tr>
+<tr><td><b>4 K drift tube, Tanuma 2000</b> (Rev. Sci. Instrum. 71, 2019)</td><td><b>separate, opposite</b></td><td>0.5 mm in, 0.5 mm out (knife-edged); Ø100 × 100 mm</td><td>1–10 Pa at 4.3 K = 1.7×10¹⁶–1.7×10¹⁷ cm⁻³; also 2 K</td><td>mass-selected ions, &lt; 10 eV</td><td>ions thermalise, drift in a uniform field of about 1 V/cm, and those near the exit leave "with the flow of helium gas"; a skimmer doubles as extraction electrode. Upper pressure set by the helium load on the surrounding vacuum</td></tr>
+<tr><td>RFQ coolers (ISOLTRAP, TITAN, ISCOOL, JYFL, SHIRaC)</td><td>separate, coaxial</td><td>6–10 mm in, 4–7 mm out; 0.4–0.9 m long</td><td>2×10¹⁴–3×10¹⁵ cm⁻³</td><td>10–140 eV ions</td><td>60–80 % transmission with rf confinement; ions lost in the gas outside the entrance</td></tr>
+<tr><td>LISOL dual chamber, arXiv:0904.3635</td><td>foil in, hole out</td><td>0.5 mm out; Ø40 × 60 mm</td><td>500 mbar</td><td>MeV</td><td>flow alone carries 33–41 % of stopped ions to the exit; the rest diffuse to walls</td></tr>
+<tr><td>IGISOL-type guides</td><td>foil in, hole out</td><td>1–2 mm out</td><td>50–500 mbar</td><td>MeV</td><td>flow-only evacuation 0.2–0.7 s in large cells, so fields are added</td></tr>
+</table>
+<p>Nuclear gas catchers run 200–1000 times denser than WALL-E and take the beam through a foil. They inform only the
+flow-transport step: flow alone works for small volumes, and diffusion to the walls is the loss.</p>
+
+<figure><img src="egorov_fig1.png" alt="Loading methods">
+<figcaption><b>Egorov thesis (Harvard 2004), Fig. 1.</b> Ways of loading a cryogenic buffer-gas cell: (a) from a beam
+through an orifice, (b) through a capillary, (c) laser ablation. Our case is (a) with ions.</figcaption></figure>
+<figure><img src="egorov_fig6.png" alt="Egorov Rb apparatus">
+<figcaption><b>Egorov thesis Fig. 6 (apparatus of Egorov et al., PRA 66, 043401).</b> Same-hole loading: the Rb beam
+enters through the orifice in the cell front cover while helium streams out of it. Charcoal shields at 4 K pump the
+escaping helium. Cell 10 cm long, 150 cm³; orifice 0–3 mm; oven 25 cm away.</figcaption></figure>
+<figure class=small><img src="egorov_fig7.png" alt="Rb loading vs density">
+<figcaption><b>Egorov thesis Fig. 7.</b> Rb loaded against helium density. Peak at 1.2×10¹⁶ cm⁻³ (±30 %): below it the atoms are
+not stopped; above it they stop at the front cover and the outflow scatters the incoming beam. The paper's fit puts the
+helium density in the charcoal-pumped region outside the hole at about 1/20 of the cell density. At the optimum the atoms
+thermalise within a few mm of the opening. The paper does not say which hole diameter (0–3 mm) this curve was taken with.</figcaption></figure>
+<figure><img src="campbell_fig1.png" alt="Campbell NH trap">
+<figcaption><b>Campbell et al., PRL 98, 213001 (2007), Fig. 1.</b> NH beam entering a buffer-gas trap cell through a
+Ø3 mm "molecular beam input aperture", the same hole the helium leaves by. The charcoal tube round the beam path was
+added to stop the escaping helium scattering the beam.</figcaption></figure>
+<figure class=small><img src="hummon_fig1.png" alt="Hummon N trap">
+<figcaption><b>Hummon et al., PRA 78, 050702 (2008), Fig. 1.</b> Same scheme with a 1 cm aperture and ³He at
+3–10×10¹⁴ cm⁻³.</figcaption></figure>
+<figure><img src="patterson15_fig1.png" alt="Patterson Doyle 2015">
+<figcaption><b>Patterson &amp; Doyle, PCCP 17, 5372 (2015), Fig. 1 (arXiv:1407.4823).</b> The closest analogue to a
+two-hole WALL-E: warm molecules are sprayed toward a 1 cm aperture in a 4.7 K helium cell and the cold molecules leave
+with the helium through a second aperture on the opposite side, into a collision-free region pumped by charcoal. The journal version gives the
+working density as 4 ± 2 × 10¹⁴ cm⁻³: low enough for thermal molecules to get through the gas curtain leaving the entrance.
+The exit aperture size and the extracted fraction are not given. Beams of acetone and propanediol could not be made, which
+the authors put down to clustering in the cell.</figcaption></figure>
+<figure><img src="patterson09_fig1.png" alt="Patterson 2009">
+<figcaption><b>Patterson, Rasmussen &amp; Doyle, New J. Phys. 11, 055018 (2009), Fig. 1.</b> In at one end, out at the
+other: hot potassium in neon enters a Ø10 × 80 mm cold tube through a 6 mm aperture; adjustable aperture
+(typically 3 mm) at the far end.</figcaption></figure>
+<figure><img src="hutzler12_fig3.png" alt="Capillary and two-stage loading">
+<figcaption><b>Hutzler, Lu &amp; Doyle, Chem. Rev. 112, 4803 (2012), Fig. 3.</b> Capillary filling (left) and the
+hot-oven two-stage version (right). The review lists beam injection as a loading method but does not discuss the
+helium leaving through the entrance.</figcaption></figure>
+<figure class=small><img src="vanbuuren_fig1.png" alt="van Buuren">
+<figcaption><b>van Buuren et al., PRL 102, 033001 (2009), Fig. 1.</b> Warm molecules through a capillary into a 5 K
+helium cell, out through a 1 mm exit into an electric guide.</figcaption></figure>
+<figure class=small><img src="sift_fig2.png" alt="SIFT instrument">
+<figcaption><b>Langford et al., J. Am. Soc. Mass Spectrom. (2023), Fig. 2.</b> Flow-tube instrument: mass-selected
+ions at 10–20 eV pass through a Venturi injector into flowing helium at 1.6×10¹⁶ cm⁻³ (inside WALL-E's range), drift with the gas
+without rf confinement, and are sampled by a separate hole downstream. The nearest existing device to "ions carried
+out by the flow".</figcaption></figure>
+
+<figure class=small><img src="tanuma_fig2.png" alt="Tanuma drift tube">
+<figcaption><b>Tanuma et al., Rev. Sci. Instrum. 71, 2019 (2000), Fig. 2.</b> The nearest existing device to a two-hole
+WALL-E: a Ø100 × 100 mm tube of helium at 4.3 K (or 2 K) and 1.7×10¹⁶–1.7×10¹⁷ cm⁻³. Mass-selected ions enter through a
+0.5 mm knife-edged hole at under 10 eV, thermalise, drift along a uniform field and leave through a 0.5 mm hole at the
+opposite end with the helium. Helium is fed from the side and leaves through both holes.</figcaption></figure>
+<figure class=small><img src="tanuma_fig1.png" alt="Tanuma apparatus">
+<figcaption><b>Tanuma et al. 2000, Fig. 1.</b> Whole apparatus: ion source and Wien filter on the left, drift tube
+under the helium bath, quadrupole mass filter on the right; 2000 l/s of pumping round the tube.</figcaption></figure>
+
+<h3>Radioactive-molecule programmes</h3>
+<p>No paper or thesis describing a cell geometry for loading an ion beam into a cryogenic buffer-gas cell was found.
+The workshop slides of Jadbabaie (ORNL, September 2024) show Einzel lens → quadrupole bender → buffer-gas cell with
+the labels "10 eV beam", "&gt; 90 % injection efficiency", "Buffer gas thermalization ~1 cm scale" (simulation), and
+state "Main outstanding challenge: Neutralization". The demonstrated route to neutral RaF is charge exchange with Na
+vapour in flight at CRIS (overall efficiency above 10 %, arXiv:2605.12767).</p>
+<figure><img src="rax_slide.png" alt="RaX slide">
+<figcaption><b>Jadbabaie, ORNL Radioactive Molecules Workshop, 19 Sep 2024, slide 21 (lower part).</b> Simulated
+injection of a 10 eV ion beam into a buffer-gas cell through a quadrupole bender. No hole sizes or gas density are given.</figcaption></figure>
+
+<h2 id=s3>3. Buffer-gas beam cells that have been built</h2>
+<p>The cells closest to WALL-E (25 mm bore × 38 mm, rear diffuser) are those of Lu 2011, White 2024 and Wilson 2026.
+They run <b>0.5–16 SCCM helium through 5–10 mm apertures</b>. No BaF source runs helium at 10–50 SCCM; helium BaF
+sources use 0.2–5 SCCM. WALL-E's 3.3 mm hole at 10–50 SCCM gives 5–50 times their density. That is needed to stop a fast
+ion, but it is outside the range where beam brightness and speed were optimised.</p>
+<h3>BaF</h3>
+<table>
+<tr><th>Source</th><th>Gas, T</th><th>Cell</th><th>Exit</th><th>Flow (SCCM)</th><th>Notes</th></tr>
+<tr><td>Groningen NL-eEDM, Mooij 2024, arXiv:2401.16590</td><td>Ne 20 K</td><td>small cube; target to exit 11 mm (21, 31 tried)</td><td>Ø4.5 mm</td><td>10–70, usually 20</td><td>180–220 m/s; 1.3×10¹¹ /sr/pulse; 10→70 SCCM gives 4.7× intensity; SF₆ at 0.03 SCCM from a 220 K tube</td></tr>
+<tr><td>Groningen BaOH, arXiv:2512.08402</td><td>Ne 20 K</td><td>Ø10 mm bore in a 30 mm block</td><td>Ø4.5 mm</td><td>20; saturates near 30</td><td>150–180 m/s</td></tr>
+<tr><td>Stuttgart, Albrecht 2020, arXiv:1906.08798</td><td>He 4 K</td><td>block, inner 40 × 50 × 44 mm</td><td>conical Ø5 mm</td><td>0.5–5, data at 1.3</td><td>angled rear inlet to avoid vortices; 190 m/s; 10¹⁴–10¹⁶ cm⁻³</td></tr>
+<tr><td>Zhejiang, Bu 2017, arXiv:1612.07449</td><td>He 4 K</td><td>45 mm cube, crossed Ø20 mm bores</td><td>78 mm²</td><td>1–20, data at 5</td><td>σ(BaF–He) = 1.4(7)×10⁻¹⁴ cm²</td></tr>
+<tr><td>Zhejiang later, arXiv:2201.04750, 2405.17883</td><td>He 4 K</td><td>single stage</td><td>Ø5, later Ø4 mm</td><td>0.5 → 0.2</td><td>200 → 90 m/s</td></tr>
+<tr><td>Harvard/MIT injector test, arXiv:2606.18368</td><td>He 2.5–4 K</td><td>bore cell, rear diffuser</td><td>Ø5 mm</td><td>3.9 He + 0.18 SF₆</td><td>heated SF₆ injector 1 mm into the bore</td></tr>
+<tr><td>York EDM³, arXiv:2410.04591</td><td>He</td><td>—</td><td>—</td><td>10 He + 0.06 SF₆</td><td>source for matrix deposition</td></tr>
+</table>
+<figure><img src="mooij_fig1.png" alt="Mooij setup">
+<figcaption><b>Mooij et al., New J. Phys. 26, 053009 (2024), Fig. 1.</b> The NL-eEDM BaF source: neon at 20 K, SF₆
+from a 220 K tube, Ø4.5 mm exit, target 11 mm from the exit.</figcaption></figure>
+<figure><img src="mooij_fig6.png" alt="Mooij flow dependence">
+<figcaption><b>Mooij et al. 2024, Fig. 6.</b> BaF beam against neon flow, 10–70 SCCM: (a) final velocity,
+(b) temperature, (c) number of molecules. More flow gives more molecules and a faster, colder beam.</figcaption></figure>
+<figure class=small><img src="albrecht_fig2.png" alt="Albrecht setup">
+<figcaption><b>Albrecht et al., PRA 101, 013413 (2020), Fig. 2.</b> Stuttgart BaF source in 4 K helium, 0.5–5 SCCM,
+conical Ø5 mm exit.</figcaption></figure>
+
+<h3>Other species</h3>
+<table>
+<tr><th>Source</th><th>Gas, T</th><th>Cell</th><th>Exit</th><th>Flow (SCCM)</th><th>Notes</th></tr>
+<tr><td>Imperial YbF, White 2024, arXiv:2408.01862</td><td>He 1.8 K</td><td><b>Ø25.4 × 38 mm</b>, diffuser plate</td><td>Ø5 mm (+ second stage, Ø9 mm mesh)</td><td>1–10, best 2</td><td>81 m/s one stage, 56 m/s two</td></tr>
+<tr><td>USC CaF, Wilson 2026, arXiv:2610.29033</td><td>He 2.4 K</td><td><b>Ø25 × 38 mm</b>, rear diffuser</td><td>4.5/6/8/10 mm tried, <b>8 best</b></td><td>0.5–16</td><td>target position changes yield &gt; 2×</td></tr>
+<tr><td>Harvard CaH, Lu 2011, arXiv:1104.3901</td><td>He 1.8 K</td><td><b>Ø25 × 38 mm</b> + slowing cell</td><td>10 × 10 mm</td><td>1–10</td><td>3×10¹⁵–3×10¹⁶ cm⁻³</td></tr>
+<tr><td>Yale SrF, Barry 2011, arXiv:1101.4229</td><td>He 3 K</td><td>crossed Ø22.9 mm, 15 cm³</td><td>Ø3 mm, 0.5 mm thick</td><td>5–20</td><td>extraction about 0.5; removal time 7 ms at 5 SCCM</td></tr>
+<tr><td>UConn SrF, Shaw 2020, arXiv:2008.00535</td><td>He</td><td>—</td><td>Ø3 mm, 40° cone</td><td>2–20, standard 15</td><td>10¹⁶ cm⁻³ at 15 SCCM</td></tr>
+<tr><td>Imperial CaF, Truppe 2018, arXiv:1707.06291</td><td>He 4 K</td><td>Ø10 mm bore, about 1 cm³</td><td>cone Ø3.5 mm</td><td>0.1–1</td><td>built to avoid slow-flow regions; 250 µs pulses</td></tr>
+<tr><td>Berlin AlF, Wright 2023, arXiv:2209.06564</td><td>He 2.7 K</td><td>Ø10 × 40 mm</td><td>Ø4 mm</td><td>1–8</td><td>extraction 10–15 %</td></tr>
+<tr><td>ACME ThO, Hutzler 2011, arXiv:1101.4217</td><td>Ne 18 K / He 5 K</td><td>Ø13 × 75 mm</td><td>0–4.5 mm, adjustable</td><td>1–100</td><td>Ne: extraction falls below about 3 mm</td></tr>
+<tr><td>Columbia BaH, Iwata 2017, arXiv:1705.00113</td><td>He 6 K</td><td>—</td><td>3–7 mm tried, 5 best; &lt; 0.5 mm long better than 3 mm long</td><td>4–22</td><td>mesh over the inlet</td></tr>
+<tr><td>Imperial Yb test cell, Bulleid 2013, arXiv:1306.0241</td><td>He 4 K</td><td>30 mm cube, inlet opposite outlet</td><td>slits</td><td>1–60</td><td>central jet with vortices either side</td></tr>
+<tr><td>Caltech YbOH, arXiv:2301.04124</td><td>He 4 K</td><td>Ø12.7 × 75 mm, diffuser</td><td>Ø5 mm</td><td>3–6</td><td>150–200 m/s</td></tr>
+<tr><td>Harvard SrOH, arXiv:2407.09907</td><td>He 4 K</td><td>Ø43 mm bore</td><td>Ø9 mm</td><td>9.9</td><td></td></tr>
+<tr><td>CFEL NH₃, Singh 2018, arXiv:1801.10586</td><td>He 3.4 K</td><td>Ø30 × 20 mm, flat or conical ends</td><td>2 mm out, 3 mm in</td><td>about 10</td><td>conical exit gives 3× the box cell</td></tr>
+</table>
+<figure><img src="white_fig1.png" alt="White YbF source">
+<figcaption><b>White et al., Phys. Rev. Research 6, 043232 (2024), Fig. 1.</b> The cell most like WALL-E: Ø25.4 mm
+bore, first stage 38 mm long, helium through a diffuser plate at the back, Ø5 mm aperture, optional second stage.
+Run at 1–10 SCCM.</figcaption></figure>
+<figure class=small><img src="wilson_fig1.png" alt="Wilson cell">
+<figcaption><b>Wilson, Youssef &amp; Anderegg, arXiv:2610.29033, Fig. 1.</b> Same bore and length (25 × 38 mm), rear
+fill line with a diffuser, exchangeable aperture plates and second stage.</figcaption></figure>
+<figure class=small><img src="wilson_fig5.png" alt="Wilson aperture scan">
+<figcaption><b>Wilson et al., Fig. 5.</b> Aperture diameter scan, experiment and simulation: 8 mm is best for
+their goal (slow molecules into a trap); 4.5 mm gives about half.</figcaption></figure>
+<figure><img src="truppe_fig1.png" alt="Truppe flow" style="max-width:520px">
+<img src="truppe_fig2.png" alt="Truppe cell">
+<figcaption><b>Truppe et al., J. Mod. Opt. 65, 648 (2018), Figs. 1 and 2.</b> Small cell (Ø10 mm bore) with the
+helium entering at an angled base, designed so that no region of slow flow or vortex can hold molecules back.</figcaption></figure>
+<figure><img src="wright_fig1.png" alt="Wright source">
+<figcaption><b>Wright et al., Mol. Phys. 121, e2146541 (2023), Fig. 1.</b> Berlin source, Ø10 mm bore, variable
+length extensions, Ø4 mm aperture.</figcaption></figure>
+<figure class=small><img src="hutzler11_fig2.png" alt="Hutzler ThO cell">
+<figcaption><b>Hutzler et al., PCCP 13, 18976 (2011), Fig. 2.</b> The ACME ThO cell, Ø13 × 75 mm, with an aperture
+adjustable from 0 to 4.5 mm in place.</figcaption></figure>
+
+<h2 id=s4>4. Design rules from these papers</h2>
+<ul>
+<li><b>Density and extraction</b> (Hutzler, Lu, Doyle 2012): density n₀ = 4f/(A v̄). Extraction is governed by
+γ = diffusion time / pumpout time and levels off for γ ≳ 1, typically near 10 %, up to &gt; 40 %. For WALL-E
+<span class=est>[est]</span>: n₀ ≈ 1.4×10¹⁶ cm⁻³ and γ ≈ 0.8 at 10 SCCM; 7×10¹⁶ cm⁻³ and γ ≈ 4 at 50 SCCM (neutral
+molecule, σ = 10⁻¹⁴ cm²).</li>
+<li><b>Aperture</b>: not smaller than about 3 mm (Hutzler). Scans give 5–8 mm as best (Iwata, Wilson). A thin plate
+beats a channel (Iwata). WALL-E's 3.33 mm in 1.59 mm is at the small end.</li>
+<li><b>Slow-flow regions and vortices lose molecules.</b> Truppe and Albrecht shaped their cells to avoid them.
+Bulleid: atoms in the central stream leave in 6 ms, atoms in the vortices stay 220 ms. Steinmacher 2026: recirculation
+in side chambers at all flows, and a large vortex at the inlet above about 5 SCCM. Vogeley 2025: vortices above about 25 SCCM in a
+16 mm cell; with on-axis injection the extraction falls as the flow rises. WALL-E's cross bore, window arm and target
+pocket are volumes of this kind.</li>
+<li><b>Diffusers</b> spread the inlet flow round the bore (White, Wilson; Iwata's mesh). No paper compares a diffuser
+against a bare tube in the same cell.</li>
+<li><b>Flow and speed</b>: more flow gives more molecules and a faster beam. Slow beams come from low flow
+(Zhejiang: 0.2 SCCM, 90 m/s) or a second stage (56 m/s). At 10–50 SCCM through 3.3 mm the beam will be fully boosted,
+approaching 1.4 v̄ ≈ 200 m/s for 4 K helium.</li>
+</ul>
+<figure class=small><img src="hutzler12_fig2.png" alt="Buffer gas cell schematic">
+<figcaption><b>Hutzler, Lu &amp; Doyle 2012, Fig. 2.</b> The standard cell and the quantities in the rules above.</figcaption></figure>
+<figure class=small><img src="hutzler12_fig5.png" alt="Extraction">
+<figcaption><b>Hutzler, Lu &amp; Doyle 2012, Fig. 5.</b> Top: extraction against γ (Yb in helium). Bottom: ThO
+extraction against aperture size; in neon it falls below about 3 mm.</figcaption></figure>
+<figure class=small><img src="bulleid_fig3.png" alt="Bulleid flow">
+<figcaption><b>Bulleid et al., PRA 88, 063404 (2013), Fig. 3.</b> Simulated helium flow in a 30 mm cube with the
+inlet opposite the outlet: a central stream with a vortex on each side.</figcaption></figure>
+<figure class=small><img src="takahashi_fig1.png" alt="Takahashi flow field">
+<img src="takahashi_fig3.png" alt="Takahashi extraction vs flow">
+<figcaption><b>Takahashi et al., Phys. Rev. Research 3, 023018 (2021), Figs. 1 and 3.</b> Simulated helium flow at
+20 SCCM in a Ø12.7 × 53 mm cell with a Ø5 mm aperture, and extraction against flow for three starting distributions:
+it saturates above about 30 SCCM.</figcaption></figure>
+<figure class=small><img src="takahashi_fig5.png" alt="Takahashi maps">
+<figcaption><b>Takahashi et al. 2021, Fig. 5.</b> Extraction fraction, pumpout time and diffusion time against where
+the molecule starts. Extraction is highest near the axis close to the aperture and drops in the corner beside it.
+For a stopped ion beam this map decides where the ions should come to rest.</figcaption></figure>
+<figure class=small><img src="steinmacher_fig1.png" alt="Steinmacher geometry">
+<img src="steinmacher_fig4.png" alt="Steinmacher flow">
+<figcaption><b>Steinmacher et al., arXiv:2609.11544, Figs. 1 and 4.</b> Simulated cell with side chambers (window and
+target ports) and its flow at 1 and 10 SCCM: recirculation in the side chambers, and a large vortex at the inlet at the
+higher flow.</figcaption></figure>
+<figure><img src="vogeley_fig1.png" alt="Vogeley geometry">
+<figcaption><b>Vogeley et al., arXiv:2508.04364, Fig. 1.</b> Spherical 16 mm cell with the helium inlet at a variable
+angle θ to the exit axis, 12–87 SCCM.</figcaption></figure>
+<figure><img src="vogeley_fig6.png" alt="Vogeley extraction">
+<figcaption><b>Vogeley et al., Fig. 6.</b> Extraction against flow. Grey band: where vortices appear. With the inlet
+on the exit axis (θ = 0°) extraction falls with flow; an inlet at 45° reaches over 70 % at 69 SCCM.</figcaption></figure>
+<figure class=small><img src="vogeley_fig3.png" alt="Vogeley flow fields">
+<figcaption><b>Vogeley et al., Fig. 3.</b> Flow and vorticity for inlet angles 0°–45° at low and high flow.</figcaption></figure>
+
+<h2 id=s5>5. What sets WALL-E's operating point</h2>
+<ul>
+<li><b>Stopping column.</b> The standard universal nuclear-stopping formula for Ba in He gives a path × density of
+4.4, 6.3, 8.4 and 11×10¹⁶ cm⁻² at 100, 250, 500 and 1000 eV <span class=est>[est]</span>. RFQ-cooler papers quote
+5×10¹⁶–1×10¹⁷ cm⁻² for 100–200 eV ions of mass about 100. No measured range for 0.1–1 keV heavy ions in helium was found.</li>
+<li>A 43 mm bore therefore needs at least 1.5×10¹⁶ cm⁻³ to stop 250 eV and 2.6×10¹⁶ cm⁻³ for 1 keV
+<span class=est>[est]</span>; about 10 SCCM and 20 SCCM through a 3.33 mm hole.</li>
+<li><b>Lower energy relaxes everything.</b> 10–20 eV or less is what every ion device without rf confinement at this density injects.
+Tanuma's 4 K tube needs at least 1 Pa (1.7×10¹⁶ cm⁻³) over 100 mm "for the sufficient thermalization" of ions injected below 10 eV.</li>
+</ul>
+
+<h2 id=s6>6. Will the molecule survive stopping?</h2>
+<ul>
+<li>D₀(Ba⁺–F) ≈ 6.3–6.5 eV <span class=est>[est]</span>, from D₀(BaF) 5.85–6.05 eV, IE(Ba) 5.21 eV, IE(BaF) 4.804 eV.
+No direct value found.</li>
+<li>Energy available in one helium collision is E × 4/161: <b>6.2 eV at 250 eV, 12 eV at 500 eV, 25 eV at 1 keV.</b>
+250 eV sits at the breakup threshold.</li>
+<li>Nearest measured analogue, O₂⁺ (bond 6.8 eV) on He (Mahan group, 1970): breakup cross section 0.013 Å² at 8 eV,
+0.05 at 11 eV, 0.8 at 19 eV, 1.5 at 28 eV. Small near threshold, rising quickly above two to three times the bond energy.</li>
+<li>Rough expectation <span class=est>[est]</span>: negligible loss at or below 250 eV, a few percent to about 10 % at 500 eV,
+possibly tens of percent at 1 keV. Order of magnitude only; BaF⁺ + He has not been measured.</li>
+<li>Practice: coolers that keep molecular ions intact inject at 20–100 eV or less. BaF⁺ and YbF⁺ have been made inside a
+helium RFQ at &lt; 20 eV (arXiv:2603.15533). TITAN breaks molecules on purpose at 10–110 eV (arXiv:2210.09889).</li>
+</ul>
+
+<h2 id=s7>7. Charge, helium attachment, wall loss, space charge</h2>
+<ul>
+<li><b>BaF⁺ stays an ion in helium.</b> Helium's ionisation energy (24.6 eV) is far above BaF's (4.8 eV). Gas catchers
+extract 1+ and 2+ ions from cold helium; survival is unchanged from 90 K to 4 K (Dendooven 2006). Ions neutralise only
+at walls. Recombination with a free electron is expected to break the molecule.</li>
+<li><b>Neutralisation inside the cell is an open problem.</b> Energetics <span class=est>[est]</span>: BaF⁺ + Rb → BaF +
+Rb⁺ is downhill by about 0.6 eV (K 0.46 eV, Cs 0.9 eV; Na is uphill by 0.34 eV). No rate was found.</li>
+<li><b>SF₆.</b> Ba⁺ + SF₆ → BaF⁺ + SF₅ runs at the capture rate, 0.6–1.3×10⁻⁹ cm³/s (arXiv:1306.0035). By analogy with
+RaF⁺, BaF⁺ should not react further <span class=unv>[unverified for BaF⁺]</span>.</li>
+<li><b>Helium attachment.</b> Three-body rates for molecular ions at 5–6 K are 0.5–4×10⁻³⁰ cm⁶/s. At 1–6×10¹⁶ cm⁻³
+the first helium attaches in 0.3–10 ms <span class=est>[est]</span>. Whether it stays depends on the BaF⁺–He binding
+energy, which is unknown (Ba⁺–He is only 12–20 K; BaF⁺ should bind more strongly). Helium cluster ions are reported from the
+4.4 K drift tube of the Tanuma group at these densities (their refs. 22–26), and Patterson &amp; Doyle blame clustering in the cell for
+molecules that never appeared in their beam.</li>
+<li><b>Wall loss by diffusion.</b> With the polarisation-limit mobility, 15.5 cm²/Vs <span class=est>[est]</span>,
+the slowest diffusion mode of a 12 mm radius bore lasts 23 ms at 1.3×10¹⁶ and 100 ms at 6×10¹⁶ cm⁻³.</li>
+<li><b>Space charge.</b> A cloud of like charges thins as n(t) = n₀/(1 + t/τ), τ = ε₀/(eKn₀). For this to be slower
+than a 50 ms pumpout the ion density must stay below about 350 cm⁻³ at 1.3×10¹⁶ and 1600 cm⁻³ at 6×10¹⁶ cm⁻³ helium:
+about <b>0.03–0.15 pA of thermalised ions</b>, continuous <span class=est>[est]</span>. The limit rises with gas density
+and falls with the time the ion spends in the cell. The nearest literature number: the FRS cryogenic cell is flat up to about 10⁴ ions/s.</li>
+</ul>
+
+<h2 id=s8>8. Not verified, and papers that would close gaps</h2>
+<p>Checked against the journal papers on 2026-12-02: Egorov 2002 (numbers confirmed; loaded fraction is about one third; the hole
+diameter at the optimum is not stated), Patterson &amp; Doyle 2015 (density is 4 ± 2 × 10¹⁴ cm⁻³, not 10¹⁵; exit size and
+extraction fraction are not given), Tanuma 2000 (added). Still not verified in the source: nozzle sizes and efficiencies of the
+cryogenic stopping cells (FRS, SHIPTRAP, ACGS); IGISOL efficiencies; flow-tube injection efficiency; any measured
+mobility of Ba⁺, Rb⁺ or BaF⁺ in 4 K helium; BaF⁺–He binding and attachment rate; BaF⁺ breakup on He; BaF⁺ + SF₆; any
+thermal BaF⁺ + alkali charge-exchange rate. The arXiv entries from 2026 were read once and not cross-checked.</p>
+<ul>
+<li>Tanuma group papers on helium cluster ions in the 4.4 K drift tube (Kojima et al., Z. Phys. D 22, 645 and 23, 181 (1992);
+Tanuma et al., J. Phys. Soc. Jpn. 68, 2570 (1999)): which ions pick up helium, at what density and field.</li>
+<li>Patterson &amp; Doyle, Mol. Phys. 110, 1757 (2012): the closed-cell version, with cell dimensions.</li>
+<li>Dressler et al., J. Chem. Phys. 89, 4707 (1988); McGuirk et al., J. Chem. Phys. 130, 194305 (2009): Ba⁺ in He.</li>
+<li>Ringvall-Moberg et al., NIM B (2019), doi:10.1016/j.nimb.2019.03.014: molecular-ion breakup in ISCOOL.</li>
+<li>Droese et al., NIM B 338, 126 (2014); Purushothaman et al., NIM B 266, 4488 (2008): cryogenic cell extraction.</li>
+</ul>
+
+<h2 id=s9>9. Suggestions for the cell</h2>
+<ol>
+<li>Two holes: a small entrance (about 1 mm) on the axis at the gas-inlet end, the exit at the far end.</li>
+<li>Decide what leaves the cell, cold ions or neutrals after charge exchange; it fixes the exit side.</li>
+<li>Inject at 250 eV or less, lower if the optics allow: breakup, stopping column and space charge all improve.</li>
+<li>Remove the dead volumes that are not needed (cross-bore ends, window arm).</li>
+<li>Keep the exit plate thin.</li>
+<li>Cryopump with 4 K charcoal round the entrance, as Egorov and Campbell did.</li>
+</ol>
+
+<h2>References</h2>
+<ol style="font-size:14px">
+<li>D. Egorov, PhD thesis, Harvard (2004); Egorov et al., Phys. Rev. A 66, 043401 (2002).</li>
+<li>W. C. Campbell et al., Phys. Rev. Lett. 98, 213001 (2007), arXiv:physics/0702071.</li>
+<li>M. T. Hummon et al., Phys. Rev. A 78, 050702 (2008), arXiv:0802.1662.</li>
+<li>D. Patterson, J. M. Doyle, Phys. Chem. Chem. Phys. 17, 5372 (2015), arXiv:1407.4823.</li>
+<li>D. Patterson, J. Rasmussen, J. M. Doyle, New J. Phys. 11, 055018 (2009), arXiv:0812.2212.</li>
+<li>L. D. van Buuren et al., Phys. Rev. Lett. 102, 033001 (2009), arXiv:0806.2523.</li>
+<li>N. R. Hutzler, H.-I. Lu, J. M. Doyle, Chem. Rev. 112, 4803 (2012), arXiv:1111.2841.</li>
+<li>N. R. Hutzler et al., Phys. Chem. Chem. Phys. 13, 18976 (2011), arXiv:1101.4217.</li>
+<li>M. C. Mooij et al., New J. Phys. 26, 053009 (2024), arXiv:2401.16590.</li>
+<li>R. Albrecht et al., Phys. Rev. A 101, 013413 (2020), arXiv:1906.08798.</li>
+<li>S. Truppe et al., J. Mod. Opt. 65, 648 (2018), arXiv:1707.06291.</li>
+<li>S. C. Wright et al., Mol. Phys. 121, e2146541 (2023), arXiv:2209.06564.</li>
+<li>A. D. White et al., Phys. Rev. Research 6, 043232 (2024), arXiv:2408.01862.</li>
+<li>Wilson, Youssef, Anderegg, arXiv:2610.29033.</li>
+<li>N. E. Bulleid et al., Phys. Rev. A 88, 063404 (2013), arXiv:1306.0241.</li>
+<li>H. Tanuma et al., Rev. Sci. Instrum. 71, 2019 (2000).</li>
+<li>Y. Takahashi et al., Phys. Rev. Research 3, 023018 (2021), arXiv:2011.11887.</li>
+<li>Steinmacher et al., arXiv:2609.11544. Vogeley et al., arXiv:2508.04364.</li>
+<li>H.-I. Lu et al., PCCP 13, 18986 (2011), arXiv:1104.3901. J. F. Barry et al., PCCP 13, 18936 (2011), arXiv:1101.4229.
+G. Z. Iwata et al., arXiv:1705.00113. V. Singh et al., Phys. Rev. A 97, 032704 (2018). E. S. Shaw, D. J. McCarron, Phys. Rev. A 102, 041302 (2020).</li>
+<li>V. S. Langford et al., J. Am. Soc. Mass Spectrom. (2023), doi:10.1021/jasms.3c00312. Y. Kaneko et al., Mass Spectroscopy 26, 35 (1978).</li>
+<li>Yu. Kudryavtsev et al., Nucl. Instrum. Methods B 267, 2908 (2009), arXiv:0904.3635. P. Dendooven et al., arXiv:nucl-ex/0510058.</li>
+<li>A. Jadbabaie, ORNL Radioactive Molecules Workshop slides (19 Sep 2024). R. F. Garcia Ruiz et al., Nature 581, 396 (2020), arXiv:1910.13416.</li>
+<li>Cheng, Chiang, Gislason, Mahan, Tsao, Werner, LBL report UCRL-19171 (1970). Chapman group, Phys. Rev. A 88, 023403 (2013), arXiv:1306.0035.</li>
+</ol>
+</body></html>
